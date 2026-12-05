@@ -1,0 +1,19 @@
+.env
+__pycache__/
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+model/data
+NOTES.md
+research/
+.claude/worktrees/
+model/results/photos-*
+
+# 构建不需要的应用商店素材
+fastlane/
+assets/screenshots/
+
+# 构建不需要的应用商店素材
+fastlane/
+assets/screenshots/

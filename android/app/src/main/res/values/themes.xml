@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 放到 res/values/themes.xml -->
+<resources>
+    <style name="Theme.HowMany" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenBackground">#1B4D3E</item>
+    </style>
+
+    <!-- 「邦点数」启动页：全屏深绿 -->
+    <style name="Theme.Splash" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#1B4D3E</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

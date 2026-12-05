@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">邦点数</string>
+    <string name="empty_title">What do you want to count?</string>
+    <string name="empty_text">Take or pick a photo</string>
+    <string name="take_photo">Take photo</string>
+    <string name="take_photo_with">Take photo with</string>
+    <string name="choose_camera">Choose camera app</string>
+    <string name="pick_photo">Pick photo</string>
+    <string name="clear">Start over</string>
+    <string name="export">Share or save</string>
+    <string name="save_to_gallery">Save to gallery</string>
+    <string name="saved">Saved to gallery</string>
+    <string name="count">Count</string>
+    <!-- The button that starts counting: one very short word. -->
+    <string name="go">GO</string>
+    <string name="counting">Counting…</string>
+    <string name="mark_exemplar">Drag a box around one object</string>
+    <string name="adjust_crop">Drag the edges to count only part of the photo</string>
+    <string name="correct">Tap to remove or add a point</string>
+    <string name="error_photo_unreadable">Couldn’t open this photo</string>
+    <string name="error_no_camera">No camera app found</string>
+    <string name="error_count_failed">Counting failed, try again</string>
+    <string name="error_export_failed">Couldn’t export the count</string>
+    <string name="copy_count">Copy count</string>
+    <string name="copied">Copied</string>
+    <plurals name="counted_objects">
+        <item quantity="one">%s object</item>
+        <item quantity="other">%s objects</item>
+    </plurals>
+    <string name="about">About</string>
+    <string name="back">Back</string>
+    <string name="tagline">Counts objects in a photo</string>
+    <string name="version">Version %s</string>
+    <string name="private_title">Stays on your phone</string>
+    <string name="private_text">Photos are analyzed on your phone. The app has no internet access.</string>
+    <string name="tips_title">For better results</string>
+    <string name="tip_light">Shoot in good light, parallel to the objects.</string>
+    <string name="tip_crop">Crop the photo to the area to count.</string>
+    <string name="tip_correct">Tap away wrong points, tap to add missed ones.</string>
+    <string name="credits_title">Built on</string>
+    <string name="credit_geco2">Counts the objects, by Pelhan, Lukežič and Kristan</string>
+    <string name="credit_sam2">The image encoder GeCo2 builds on, by Meta</string>
+    <string name="credit_onnxruntime">Runs the model on your phone, by Microsoft</string>
+    <string name="credit_space_grotesk">The typeface of the count, by Florian Karsten</string>
+    <string name="contribute_title">Get involved</string>
+    <string name="source_code">Source code</string>
+    <string name="source_code_text">Free software on GitHub</string>
+    <string name="report_problem">Report a problem</string>
+    <string name="report_problem_text">A crash or a feature request? Open an issue</string>
+    <string name="contact">Contact</string>
+    <string name="licenses_title">Open source licenses</string>
+    <plurals name="licenses_count">
+        <item quantity="one">%d work the app bundles</item>
+        <item quantity="other">%d works the app bundles</item>
+    </plurals>
+    <string name="footer">how many? is free software under the MIT license.</string>
+    <string name="error_no_app">No app found to open this</string>
+    <string name="crash_title">The app closed unexpectedly</string>
+    <string name="crash_text">Help us fix it by sending a report by mail? It holds technical details and the app’s log, no photos.</string>
+    <string name="send_report">Send report</string>
+    <string name="not_now">Not now</string>
+    <string name="share_diagnostics">Share diagnostics</string>
+    <string name="share_diagnostics_text">Send us the app’s log by mail, no photos</string>
+    <string name="report_text">What did you do when the problem happened?\n\n</string>
+    <string name="error_no_mail_app">No mail app found</string>
+    <string name="error_report_failed">Couldn’t create the report</string>
+    <!-- The subject of reports mailed to us; %s is the app version. -->
+    <string name="report_subject" translatable="false">how many? %s report</string>
+</resources>

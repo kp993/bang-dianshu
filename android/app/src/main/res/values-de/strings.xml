@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="empty_title">Was möchtest du zählen?</string>
+    <string name="empty_text">Mach oder wähle ein Foto</string>
+    <string name="take_photo">Foto aufnehmen</string>
+    <string name="take_photo_with">Foto aufnehmen mit</string>
+    <string name="choose_camera">Kamera-App wählen</string>
+    <string name="pick_photo">Foto wählen</string>
+    <string name="clear">Nochmal</string>
+    <string name="export">Teilen oder speichern</string>
+    <string name="save_to_gallery">In Galerie speichern</string>
+    <string name="saved">In Galerie gespeichert</string>
+    <string name="count">Zählen</string>
+    <string name="go">LOS</string>
+    <string name="counting">Zähle…</string>
+    <string name="mark_exemplar">Zieh einen Rahmen um ein Objekt</string>
+    <string name="adjust_crop">Zieh die Ränder, um nur einen Ausschnitt zu zählen</string>
+    <string name="correct">Tippe, um einen Punkt zu entfernen oder hinzuzufügen</string>
+    <string name="error_photo_unreadable">Dieses Foto lässt sich nicht öffnen</string>
+    <string name="error_no_camera">Keine Kamera-App gefunden</string>
+    <string name="error_count_failed">Zählen fehlgeschlagen, versuch es noch einmal</string>
+    <string name="error_export_failed">Export fehlgeschlagen</string>
+    <string name="copy_count">Anzahl kopieren</string>
+    <string name="copied">Kopiert</string>
+    <plurals name="counted_objects">
+        <item quantity="one">%s Objekt</item>
+        <item quantity="other">%s Objekte</item>
+    </plurals>
+    <string name="about">Über die App</string>
+    <string name="back">Zurück</string>
+    <string name="tagline">Zählt Objekte auf Fotos</string>
+    <string name="version">Version %s</string>
+    <string name="private_title">Bleibt auf deinem Handy</string>
+    <string name="private_text">Fotos werden auf deinem Handy ausgewertet. Die App hat keinen Internetzugriff.</string>
+    <string name="tips_title">Für bessere Ergebnisse</string>
+    <string name="tip_light">Bei gutem Licht parallel zu den Objekten fotografieren.</string>
+    <string name="tip_crop">Foto auf den Bereich zuschneiden, der gezählt werden soll.</string>
+    <string name="tip_correct">Falsche Punkte wegtippen, fehlende hinzufügen.</string>
+    <string name="credits_title">Gebaut mit</string>
+    <string name="credit_geco2">Zählt die Objekte, von Pelhan, Lukežič und Kristan</string>
+    <string name="credit_sam2">Der Bildencoder, auf dem GeCo2 aufbaut, von Meta</string>
+    <string name="credit_onnxruntime">Führt das Modell auf deinem Handy aus, von Microsoft</string>
+    <string name="credit_space_grotesk">Die Schrift der Anzahl, von Florian Karsten</string>
+    <string name="contribute_title">Mitmachen</string>
+    <string name="source_code">Quellcode</string>
+    <string name="source_code_text">Freie Software auf GitHub</string>
+    <string name="report_problem">Problem melden</string>
+    <string name="report_problem_text">Absturz oder Feature-Wunsch? Erstell ein Issue</string>
+    <string name="contact">Kontakt</string>
+    <string name="licenses_title">Open-Source-Lizenzen</string>
+    <plurals name="licenses_count">
+        <item quantity="one">%d Werk, das die App mitbringt</item>
+        <item quantity="other">%d Werke, die die App mitbringt</item>
+    </plurals>
+    <string name="footer">how many? ist freie Software unter der MIT-Lizenz.</string>
+    <string name="error_no_app">Keine App zum Öffnen gefunden</string>
+    <string name="crash_title">Die App wurde unerwartet beendet</string>
+    <string name="crash_text">Hilf uns, das zu beheben, und schick uns einen Bericht per Mail. Er enthält technische Details und das Protokoll der App, keine Fotos.</string>
+    <string name="send_report">Bericht senden</string>
+    <string name="not_now">Nicht jetzt</string>
+    <string name="share_diagnostics">Diagnose teilen</string>
+    <string name="share_diagnostics_text">Schick uns das Protokoll der App per Mail, ohne Fotos</string>
+    <string name="report_text">Was hast du gemacht, als das Problem auftrat?\n\n</string>
+    <string name="error_no_mail_app">Keine Mail-App gefunden</string>
+    <string name="error_report_failed">Bericht konnte nicht erstellt werden</string>
+</resources>
